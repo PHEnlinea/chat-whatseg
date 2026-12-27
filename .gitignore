@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.env
+data/*.sqlite3
+data/*.sqlite3-shm
+data/*.sqlite3-wal
+*.log
+wa-bridge/node_modules/
+wa-bridge/auth/
+wa-bridge/events.ndjson
+wa-bridge/*.log
+
+
+# Datos privados: chats, multimedia, sesiones y registros
+data/
+wa-bridge/*.ndjson
+.env.*
+!.env.example

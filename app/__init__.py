@@ -1,0 +1,2 @@
+"""Conecta Suite application package."""
+
